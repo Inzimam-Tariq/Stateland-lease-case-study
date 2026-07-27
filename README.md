@@ -1,8 +1,14 @@
-
 # Stateland Lease System — "Apna Khait Apna Rozgar"
 
-**Live:** Restricted access — deployed government system, login required for role-based users (District Collector office staff, applicants, and administrators)
+**Live:** [Admin Side](https://bor.pulse.gop.pk) - [Client/Applicant Side](https://akar.pulse.gop.pk/) — restricted access, login required for role-based users (District Collector office staff, applicants, and administrators)
 **Program:** Government of Punjab initiative for leasing state land to the public
+
+## Screenshots
+
+<!-- Add 3-5 screenshots below, e.g.: -->
+<!-- ![Parcel Identification Map](./screenshots/parcel-map.png) -->
+<!-- ![Application Scrutiny View](./screenshots/scrutiny.png) -->
+<!-- ![Balloting Results](./screenshots/balloting.png) -->
 
 ## Overview
 
